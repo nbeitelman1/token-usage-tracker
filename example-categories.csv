@@ -1,0 +1,4 @@
+date,category,input_tokens,output_tokens,runs
+2027-01-01,chat,520000,18000,42
+2027-01-01,subagents,210000,7000,18
+2027-01-01,scheduled-jobs,130000,3000,11
